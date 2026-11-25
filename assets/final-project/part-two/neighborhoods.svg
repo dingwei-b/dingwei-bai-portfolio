@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640pt" height="463pt" viewBox="0 0 640 463" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">How population changes the comparison</title>
+  <desc id="figure-description">Neighborhoods ordered by count in 2024. Resident counts from the 2020 Census. Squirrel Hill South: 1,035 issue groups, 15,317 residents and 67.6 groups per 1,000 residents. Shadyside: 827 issue groups, 15,317 residents and 54.0 groups per 1,000 residents. Squirrel Hill North: 543 issue groups, 11,879 residents and 45.7 groups per 1,000 residents. North Oakland: 329 issue groups, 10,691 residents and 30.8 groups per 1,000 residents. Central Oakland: 282 issue groups, 5,835 residents and 48.3 groups per 1,000 residents. South Oakland: 207 issue groups, 3,329 residents and 62.2 groups per 1,000 residents. West Oakland: 196 issue groups, 2,534 residents and 77.3 groups per 1,000 residents.</desc>
+  <rect x="0" y="0" width="640" height="463" fill="white" />
+  <text x="18" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="bold" fill="#20333D" text-anchor="start">How population changes the comparison</text>
+  <text x="18" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#475B63" text-anchor="start">Seven neighborhoods, ordered by their 2024 issue count</text>
+  <text x="18" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#20333D" text-anchor="start">Neighborhood</text>
+  <text x="253" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#20333D" text-anchor="end">Records</text>
+  <text x="350" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#20333D" text-anchor="end">Residents</text>
+  <text x="378" y="104" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#20333D" text-anchor="start">Records per 1,000</text>
+  <text x="253" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#475B63" text-anchor="end">2024</text>
+  <text x="350" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#475B63" text-anchor="end">2020</text>
+  <text x="378" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#475B63" text-anchor="start">2020 residents</text>
+  <rect x="378.0" y="143" width="0.85" height="247" fill="#D9E2E2" />
+  <text x="378.0" y="411" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#475B63" text-anchor="middle">0</text>
+  <rect x="476.4" y="143" width="0.85" height="247" fill="#D9E2E2" />
+  <text x="476.4" y="411" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#475B63" text-anchor="middle">40</text>
+  <rect x="574.8" y="143" width="0.85" height="247" fill="#D9E2E2" />
+  <text x="574.8" y="411" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#475B63" text-anchor="middle">80</text>
+  <text x="18" y="165" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#20333D" text-anchor="start">Squirrel Hill South</text>
+  <text x="253" y="165" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#156467" text-anchor="end">1,035</text>
+  <text x="350" y="165" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#475B63" text-anchor="end">15,317</text>
+  <rect x="378" y="153" width="166.227" height="14" fill="#648783" />
+  <text x="550.23" y="165" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#20333D" text-anchor="start">67.6</text>
+  <text x="18" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#20333D" text-anchor="start">Shadyside</text>
+  <text x="253" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#20333D" text-anchor="end">827</text>
+  <text x="350" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#475B63" text-anchor="end">15,317</text>
+  <rect x="378" y="188" width="132.821" height="14" fill="#648783" />
+  <text x="516.82" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#20333D" text-anchor="start">54.0</text>
+  <text x="18" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#20333D" text-anchor="start">Squirrel Hill North</text>
+  <text x="253" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#20333D" text-anchor="end">543</text>
+  <text x="350" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#475B63" text-anchor="end">11,879</text>
+  <rect x="378" y="223" width="112.449" height="14" fill="#648783" />
+  <text x="496.45" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#20333D" text-anchor="start">45.7</text>
+  <text x="18" y="270" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#20333D" text-anchor="start">North Oakland</text>
+  <text x="253" y="270" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#20333D" text-anchor="end">329</text>
+  <text x="350" y="270" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#475B63" text-anchor="end">10,691</text>
+  <rect x="378" y="258" width="75.703" height="14" fill="#648783" />
+  <text x="459.7" y="270" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#20333D" text-anchor="start">30.8</text>
+  <text x="18" y="305" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#20333D" text-anchor="start">Central Oakland</text>
+  <text x="253" y="305" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#20333D" text-anchor="end">282</text>
+  <text x="350" y="305" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#475B63" text-anchor="end">5,835</text>
+  <rect x="378" y="293" width="118.889" height="14" fill="#648783" />
+  <text x="502.89" y="305" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#20333D" text-anchor="start">48.3</text>
+  <text x="18" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#20333D" text-anchor="start">South Oakland</text>
+  <text x="253" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#20333D" text-anchor="end">207</text>
+  <text x="350" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#475B63" text-anchor="end">3,329</text>
+  <rect x="378" y="328" width="152.965" height="14" fill="#648783" />
+  <text x="536.96" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#20333D" text-anchor="start">62.2</text>
+  <text x="18" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#20333D" text-anchor="start">West Oakland</text>
+  <text x="253" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#20333D" text-anchor="end">196</text>
+  <text x="350" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#475B63" text-anchor="end">2,534</text>
+  <rect x="378" y="363" width="190.276" height="14" fill="#156467" />
+  <text x="574.28" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#20333D" text-anchor="start">77.3</text>
+  <text x="18" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475B63" text-anchor="start">Sources: City of Pittsburgh 311 archive and UCSUR 2020 Census extract.</text>
+</svg>

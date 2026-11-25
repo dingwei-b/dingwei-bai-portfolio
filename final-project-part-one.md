@@ -4,7 +4,7 @@ title: "Final project, Part I: Streets around campus"
 permalink: /final-project-part-one.html
 ---
 
-[← Back to my portfolio](index.html)
+[← Back to my portfolio](index.html) · [Part II: Story draft and user research](final-project-part-two.html)
 
 # What gets reported on the streets near campus?
 
@@ -109,4 +109,4 @@ I used GPT to organize the data, classify the request types in the Category defi
 - City of Pittsburgh. *Neighborhoods*. [WPRDC catalog](https://data.wprdc.org/dataset/neighborhoods2) and [City ArcGIS layer](https://services1.arcgis.com/YZCmUqbcsUpOKfj7/arcgis/rest/services/PGHWebNeighborhoods/FeatureServer/0). Accessed November 18, 2026.
 - City of Pittsburgh. *Contacting 311*. [Reporting options](https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311). Accessed November 18, 2026.
 
-[← Back to my portfolio](index.html)
+[← Back to my portfolio](index.html) · [Part II: Story draft and user research](final-project-part-two.html)

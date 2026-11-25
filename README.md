@@ -24,6 +24,10 @@ I’m also interested in learning how to evaluate visualizations critically, rec
 
 ## Portfolio
 
+### [Final project, Part II: What gets reported on the way to class?](final-project-part-two.html)
+
+Follow Pittsburgh's 311 street maintenance records through seven neighborhoods near campus. See which issues people reported, how neighborhood size changes the comparison, and what made April stand out.
+
 ### [Final project, Part I: Streets around campus](final-project-part-one.html)
 
 What kinds of street maintenance issues get reported in the neighborhoods around CMU and Pitt? This proposal uses Pittsburgh's 2024 311 records to compare issue types, nearby neighborhoods, and monthly patterns. It includes the story outline, two Python storyboards, working data, and the plan for an interactive final story.
