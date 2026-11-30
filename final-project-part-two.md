@@ -4,7 +4,7 @@ title: "Final project, Part II: Streets around campus"
 permalink: /final-project-part-two.html
 ---
 
-[Portfolio home](index.html) · [Part I: Project proposal](final-project-part-one.html)
+[Portfolio home](index.html) · [Part I: Project proposal](final-project-part-one.html) · [Part III: Final story](final-project-part-three.html)
 
 # What gets reported on the way to class?
 
@@ -84,4 +84,4 @@ I used GPT to organize the three readers’ responses into findings, find the po
 - University of Pittsburgh, University Center for Social and Urban Research. *City of Pittsburgh Neighborhood Population 2020*. Western Pennsylvania Regional Data Center. [Census data extract](https://data.wprdc.org/dataset/95af9f2c-61c8-446b-ae72-852e195684f3/resource/a8414ed5-c50f-417e-bb67-82b734660da6). Accessed November 24, 2026. [Seven-neighborhood population file](data/final-project/neighborhood-population-2020.csv).
 - City of Pittsburgh. *Neighborhoods*. [WPRDC catalog](https://data.wprdc.org/dataset/neighborhoods2). Accessed November 18, 2026. [Study-area geometry](data/final-project/study-area.geojson).
 
-[Portfolio home](index.html) · [Part I: Project proposal](final-project-part-one.html)
+[Portfolio home](index.html) · [Part I: Project proposal](final-project-part-one.html) · [Part III: Final story](final-project-part-three.html)

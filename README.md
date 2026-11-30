@@ -24,6 +24,10 @@ I’m also interested in learning how to evaluate visualizations critically, rec
 
 ## Portfolio
 
+### [Final project, Part III: A broken sidewalk on the way to class](final-project-part-three.html)
+
+[Read the finished story](https://carnegiemellon.shorthandstories.com/a-broken-sidewalk-on-the-way-to-class/index.html) about the sidewalk reports that stood out near CMU and Pitt in April 2024.
+
 ### [Final project, Part II: What gets reported on the way to class?](final-project-part-two.html)
 
 Follow Pittsburgh's 311 street maintenance records through seven neighborhoods near campus. See which issues people reported, how neighborhood size changes the comparison, and what made April stand out.
